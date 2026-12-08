@@ -1,0 +1,11 @@
+{
+  "name": "prisma-flashcards",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Призма — карточки для заучивания слов (немецкий / английский), PWA с интервальными повторениями как в Anki",
+  "type": "module",
+  "scripts": {
+    "test": "TZ=Europe/Moscow node --test tests/*.test.mjs",
+    "start": "python3 -m http.server 8000"
+  }
+}
